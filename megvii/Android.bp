@@ -18,6 +18,7 @@ cc_library_shared {
 }
 
 cc_library_shared {
-    name: "libmegface",
+    name: "libmegface.megvii",
+    stem: "libmegface",
     vendor: true,
 }
